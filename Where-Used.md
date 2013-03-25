@@ -6,5 +6,6 @@ The node-serialport module can be used in many world domination schemes, here ar
 * [node-insteon](https://github.com/gcanivet/node-insteon) - insteon plm parser
 * [johnny-five](https://github.com/rwldrn/johnny-five) - Firmata based Arduino Framework
 * [Ninja Blocks](https://github.com/ninjablocks/client) - Ninja Blocks Client
+* [create-oi](https://github.com/drzaiusx11/create-oi) - iRobot Create (roomba minus the vacuum) driver
 
 *Note:* this is a wiki, so be sure to add your projects/sites as well!
