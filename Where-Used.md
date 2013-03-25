@@ -7,5 +7,6 @@ The node-serialport module can be used in many world domination schemes, here ar
 * [johnny-five](https://github.com/rwldrn/johnny-five) - Firmata based Arduino Framework
 * [Ninja Blocks](https://github.com/ninjablocks/client) - Ninja Blocks Client
 * [create-oi](https://github.com/drzaiusx11/create-oi) - iRobot Create (roomba minus the vacuum) driver
+* [devicestack](https://github.com/adrai/devicestack) - This module helps you to represent a device and its protocol.
 
 *Note:* this is a wiki, so be sure to add your projects/sites as well!
