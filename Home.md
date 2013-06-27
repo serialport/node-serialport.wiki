@@ -5,6 +5,7 @@ Welcome to the fun world of hardware hacking without leaving the comfort of your
 
 ## Installation Instructions
 
+On Windows 7 and above, please use the following instructions. We are assuming from a vanilla Windows installation so your mileage may vary depending on things you already have installed. If you find conflicts, please let us know via a [GitHub Issue](https://github.com/voodootikigod/node-serialport/issues/new)
 #### Windows
 
 #### Mac OS X
