@@ -33,7 +33,7 @@ sudo apt-get upgrade -y</pre>
 4. Download and install node.js:<pre>wget http://nodejs.org/dist/v0.10.12/node-v0.10.12-linux-arm-pi.tar.gz
 tar xvfz node-v0.10.12-linux-arm-pi.tar.gz
 sudo mv node-v0.10.12-linux-arm-pi /opt/node/</pre>
-5. Set up your paths correctly:<pre>echo 'export PATH="$PATH:/opt/node/bin" >> ~/.bashrc
+5. Set up your paths correctly:<pre>echo 'export PATH="$PATH:/opt/node/bin"' >> ~/.bashrc
 source ~/.bashrc</pre> 
 
 
