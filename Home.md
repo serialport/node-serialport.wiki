@@ -25,6 +25,18 @@ On Windows 7 and above, please use the following instructions. We are assuming f
 #### Desktop Linux (Debian/Ubuntu)
 
 
+#### Raspberry Pi Linux (Raspbian)
+1. Starting with a a vanilla New Out of the Box Software (NOOBS) [Raspbian image](http://www.raspberrypi.org/downloads) (currently tested: 5/25/2013)
+2. Log into your Raspberry Pi through whatever means works best and ensure you are on a terminal prompt for the remaining steps. This could be local or through an SSH (or a serial connection if you like).
+3. Issue the following commands to ensure you are up to date:<pre>sudo apt-get update
+sudo apt-get upgrade -y</pre>
+4. Download and install node.js:<pre>wget http://nodejs.org/dist/v0.10.12/node-v0.10.12-linux-arm-pi.tar.gz
+tar xvfz node-v0.10.12-linux-arm-pi.tar.gz
+mv node-v0.10.12-linux-arm-pi /opt/node/</pre>
+5. Set up your paths correctly:<pre>echo 'export PATH="$PATH:/opt/node/bin" >> ~/.bashrc
+source ~/.bashrc</pre> 
+
+
 
 
 
