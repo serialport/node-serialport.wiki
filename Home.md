@@ -12,8 +12,13 @@ On Windows 7 and above, please use the following instructions. We are assuming f
 
 1. Starting with a vanilla Windows 7 (or higher, should be fine) installation
 2. Download and Install the **free** [Windows SDK 7.1](http://www.microsoft.com/en-us/download/details.aspx?id=8279) and select every option (you can unselect options if you absolutely know what you are doing by unselecting them, but it is easier just to select all options).
-3. Install [node.js 0.10.12+](http://nodejs.org/) using the preferred compiler settings, either [32-bit](http://nodejs.org/dist/v0.10.12/node-v0.10.12-x86.msi) or [64-bit](http://nodejs.org/dist/v0.10.12/x64/node-v0.10.12-x64.msi). Those are Microsoft Installer (MSI) format, if you prefer .exe binaries, please obtain those from [here](http://nodejs.org/download/)
-4. Install [Python 2.7.5](http://www.python.org/download/releases/2.7.5/) for any questions, please refer to their [FAQ](http://docs.python.org/2/faq/windows.html).
+3. Install [node.js 0.10.12+](http://nodejs.org/) using the preferred compiler settings, either [32-bit](http://nodejs.org/dist/v0.10.12/node-v0.10.12-x86.msi) or [64-bit](http://nodejs.org/dist/v0.10.12/x64/node-v0.10.12-x64.msi). Those are Microsoft Installer (MSI) format, if you prefer .exe binaries, please obtain those from [here](http://nodejs.org/download/). Default settings are perfect.
+4. Install [Python 2.7.5](http://www.python.org/download/releases/2.7.5/) for any questions, please refer to their [FAQ](http://docs.python.org/2/faq/windows.html). Default settings are perfect.
+5. Open the Windows SDK 7.1 Command prompt (this allows the C++ compiler to be available on the path).
+6. Enter the following command in the prompt which adds Python to the path (the Python installed doesn't do this for you).<pre>set path=%path%;C:\Python27</pre>
+7. Enter the following command in the prompt to install serialport for you!<pre>npm install serialport</pre>
+
+
 
 #### Mac OS X
 
