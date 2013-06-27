@@ -35,6 +35,7 @@ tar xvfz node-v0.10.12-linux-arm-pi.tar.gz
 sudo mv node-v0.10.12-linux-arm-pi /opt/node/</pre>
 5. Set up your paths correctly:<pre>echo 'export PATH="$PATH:/opt/node/bin"' >> ~/.bashrc
 source ~/.bashrc</pre> 
+6. Install using npm<pre>npm install serialport</pre>
 
 
 
