@@ -1,6 +1,6 @@
 In order to attach the Visual Studio debugger to node-serialport on Windows, perform the following steps:
 
-## Download and build a stable version of node.js, both debug and release builds
+### Download and build a stable version of node.js, both debug and release builds
 
 ```
 git clone node
@@ -14,7 +14,7 @@ Substitute your target version of node for the v0.10.21 below.  Note if you don'
 
 We build the debug version because a node.lib is required to build the node-serialport and we want a matching debug .lib file.  We build the release version because you want to use a release build of node.exe to execute your test code.
 
-## Download and build a debug version of node-serialport
+### Download and build a debug version of node-serialport
 
 ```
 cd ..
