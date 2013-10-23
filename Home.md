@@ -37,7 +37,9 @@ sudo mv node-v0.10.12-linux-arm-pi /opt/node/</pre>
 source ~/.bashrc</pre> 
 6. Install using npm, note this will take a while as it is actually compiling code and that ARM processor is getting a workout.<pre>npm install serialport</pre>
 
+## Debugging Instructions
 
+[[Debugging-on-Windows]]
 
 
 
