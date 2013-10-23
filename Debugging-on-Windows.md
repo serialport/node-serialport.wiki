@@ -23,6 +23,8 @@ git clone node-serialport
 
 In theory, you can install node-gyp and call:
 ```
+npm install -g node-gyp
+node-gyp configure
 node-gyp build --debug
 ```
 but this did not work for me, so I used the workaround below where I run npm install and then copy the full path to node-gyp that it uses and then append --debug to the end of it.
