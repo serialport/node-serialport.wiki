@@ -40,5 +40,7 @@ Now you can start a node-serialport session and then open the vcxproj (~\node-se
 To make it easier to manually test, I use [fibrous](https://github.com/goodeggs/fibrous) to add sync method calls like this:
 
 ```
-var ports = serialport.sync.list();
+npm install -g fibrous
+fibrous
+> var ports = serialport.sync.list();
 ```
