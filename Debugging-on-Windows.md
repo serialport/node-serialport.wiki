@@ -19,6 +19,7 @@ We build the debug version because a node.lib is required to build the node-seri
 ```
 cd ..
 git clone node-serialport
+cd node-serialport
 ```
 
 In theory, you can install node-gyp and call:
