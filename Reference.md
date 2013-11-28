@@ -35,7 +35,7 @@ Attempts to open a connection to the serial port on `process.nextTick`. The defa
 
 Called when a connection has been opened. The callback should be a function that looks like: `function (error) { ... }`
 
-### open (callback)
+### .open (callback)
 
 Opens a connection to the given serial port.
 
@@ -43,7 +43,7 @@ Opens a connection to the given serial port.
 
 Called when a connection has been opened. The callback should be a function that looks like: `function (error) { ... }`
 
-### write (buffer, callback)
+### .write (buffer, callback)
 
 Writes data to the given serial port.
 
@@ -55,15 +55,15 @@ The `buffer` parameter accepts a [`Buffer` ](http://nodejs.org/api/buffer.html) 
 
 Called once the write operation returns. The callback should be a function that looks like: `function (error) { ... }` _Note: The write operation is non-blocking. When it returns, data may still have not actually been written to the serial port. See `drain()`._
 
-### pause
+### .pause ()
 
 Pauses an open connection.
 
-### resume
+### .resume ()
 
 Resumes a paused connection.
 
-### close (callback)
+### .close (callback)
 
 Closes an open connection.
 
