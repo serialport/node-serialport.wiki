@@ -79,6 +79,18 @@ Waits until all output data has been transmitted to the serial port. See [`tcdra
 
 Called once the drain operation returns. The callback should be a function that looks like: `function (error) { ... }`
 
+**Example**
+
+Writes `data` and waits until it has finish transmitting to the target serial port before calling the callback.
+
+```
+function writeAndDrain (data, callback) {
+  sp.write(data, function () {
+    sp.drain(callback);
+  });
+}
+```
+
 ### .close (callback)
 
 Closes an open connection.
