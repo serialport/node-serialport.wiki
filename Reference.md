@@ -100,3 +100,11 @@ Closes an open connection.
 Called once a connection is closed. Closing a connection will also remove all event listeners. The callback should be a function that looks like: `function (error) { ... }`
 
 ## Events
+
+### .on('open', callback)
+
+### .on('data', callback)
+
+### .on('close', callback)
+
+### .on('error', callback)
