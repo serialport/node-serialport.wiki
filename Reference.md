@@ -51,7 +51,7 @@ Writes data to the given serial port.
 
 The `buffer` parameter accepts a [`Buffer` ](http://nodejs.org/api/buffer.html) object, or a type that is accepted by the `Buffer` constructor (ex. an array of bytes or a string).
 
-**_callback_ (optional)**
+**_callback (optional)_**
 
 Called once the write operation returns. The callback should be a function that looks like: `function (error) { ... }` _Note: The write operation is non-blocking. When it returns, data may still have not actually been written to the serial port. See `drain()`._
 
@@ -63,11 +63,27 @@ Pauses an open connection.
 
 Resumes a paused connection.
 
+### .flush (callback)
+
+Flushes data received but not read. See [`tcflush()`](http://linux.die.net/man/3/tcflush) for Mac/Linux and ['FlushFileBuffers'](http://msdn.microsoft.com/en-us/library/windows/desktop/aa364439(v=vs.85).aspx) for Windows.
+
+**_callback (optional)_**
+
+Called once the flush operation returns. The callback should be a function that looks like: `function (error) { ... }`
+
+### .drain (callback)
+
+Waits until all output data has been transmitted to the serial port. See [`tcdrain()`](http://linux.die.net/man/3/tcdrain) for more information.
+
+**_callback (optional)_**
+
+Called once the drain operation returns. The callback should be a function that looks like: `function (error) { ... }`
+
 ### .close (callback)
 
 Closes an open connection.
 
-**_callback_ (optional)**
+**_callback (optional)_**
 
 Called once a connection is closed. Closing a connection will also remove all event listeners. The callback should be a function that looks like: `function (error) { ... }`
 
