@@ -8,5 +8,6 @@ The node-serialport module can be used in many world domination schemes, here ar
 * [Ninja Blocks](https://github.com/ninjablocks/client) - Ninja Blocks Client
 * [create-oi](https://github.com/drzaiusx11/create-oi) - iRobot Create (roomba minus the vacuum) driver
 * [devicestack](https://github.com/adrai/devicestack) - This module helps you to represent a device and its protocol.
+* [node-ax25](https://github.com/echicken/node-ax25) - A KISS and AX.25 packet radio stack for node.js.
 
 *Note:* this is a wiki, so be sure to add your projects/sites as well!
